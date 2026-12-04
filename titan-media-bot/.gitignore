@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.mp4
+*.sqlite3*
+/data/
+/sessions/
+TK_cookies_*.json
