@@ -5,8 +5,8 @@ Telegram-панель для подготовки видео и планиров
 ## Запуск
 
 ```bash
-git clone https://github.com/UnionUnllimited/ChatUPD.git titan-media-bot
-cd titan-media-bot
+git clone https://github.com/UnionUnllimited/ChatUPD1.git titan-media
+cd titan-media/titan-media-bot
 cp .env.example .env
 nano .env
 docker compose up -d --build
