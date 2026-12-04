@@ -1,0 +1,18 @@
+services:
+  titan-media:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    init: false
+    shm_size: 1gb
+    stop_grace_period: 30s
+    ports:
+      - '127.0.0.1:5900:5900'
+    volumes:
+      - media-data:/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+volumes:
+  media-data:
