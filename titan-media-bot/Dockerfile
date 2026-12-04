@@ -9,5 +9,5 @@ USER media
 RUN python -m playwright install chromium && phantomwright_driver install chromium
 COPY --chown=media:media . /app
 WORKDIR /data
-ENTRYPOINT ["/usr/bin/tini","--","/app/entrypoint.sh"]
+ENTRYPOINT ["/usr/bin/tini","--","/bin/sh","/app/entrypoint.sh"]
 CMD ["python","/app/bot.py"]
